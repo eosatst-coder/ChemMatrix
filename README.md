@@ -1,0 +1,1 @@
+pip install PyQt5 rdkit-pypi Pillow
