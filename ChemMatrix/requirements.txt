@@ -1,0 +1,3 @@
+# ChemMatrix Application Requirements
+rdkit==2023.03.1
+tkinter
